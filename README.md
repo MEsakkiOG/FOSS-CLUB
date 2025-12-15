@@ -1,2 +1,2 @@
 # FOSS-CLUB
-For Workshop
+For open source - Workshop 
